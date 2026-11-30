@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rủ chơi Free Fire</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #090b22, #182b52, #6b251c);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    padding: 25px 12px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: rgba(0,0,0,0.65);
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 0 25px orange;
+}
+
+h1 {
+    color: orange;
+    font-size: 30px;
+    text-shadow: 0 0 15px red;
+}
+
+h2 {
+    color: #ffdf70;
+}
+
+img {
+    width: 100%;
+    border-radius: 18px;
+    margin: 15px 0;
+    border: 3px solid orange;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.game {
+    font-size: 65px;
+    margin: 10px;
+}
+
+button {
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.yes {
+    background: orange;
+    color: black;
+}
+
+.no {
+    background: white;
+    color: black;
+}
+
+#result {
+    color: #ffdf70;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="game">🔥🎮🔥</div>
+
+    <h1>Ê! CHIẾN FREE FIRE KHÔNG?</h1>
+
+    <h2>ĐANG THIẾU ĐỒNG ĐỘI!</h2>
+
+    <img src="anh-ban-be.jpeg" alt="Ảnh nhóm bạn">
+
+    <p>
+        Nhìn ảnh này có thấy nhớ những ngày vui không? 😂
+        <br>
+        Bỏ hết mọi thứ, vào Free Fire làm vài trận nhé!
+    </p>
+
+    <h2>🎯 NHIỆM VỤ HÔM NAY</h2>
+
+    <p>
+        🔫 Chiến rank cùng nhau<br>
+        🏆 Cùng nhau lấy Booyah<br>
+        😂 Thua không được giận nhau
+    </p>
+
+    <button class="yes" onclick="accept()">
+        ĐỒNG Ý 🔥
+    </button>
+
+    <button class="no" onclick="decline()">
+        KHÔNG 😭
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script>
+
+function accept() {
+    document.getElementById("result").innerHTML =
+    "🔥 CHỐT KÈO! 5 PHÚT NỮA VÀO GAME! 🔥<br>BOOYAH ĐANG CHỜ!";
+}
+
+function decline() {
+    document.getElementById("result").innerHTML =
+    "😭 KHÔNG CHƠI THÌ THÔI, MAI RỦ TIẾP!";
+}
+
+</script>
+
+</body>
+</html>
